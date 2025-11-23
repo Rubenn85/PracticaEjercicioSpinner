@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PracticaEjercicioSpinner</string>
+    <string-array name="sp_lista">
+        <item>Queso</item>
+        <item>Jamon</item>
+        <item>Mortadela</item>
+    </string-array>
+</resources>
